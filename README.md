@@ -59,8 +59,7 @@ encompassing:
 - Freenet
 - ZeroNet
 
-**Dataset Link:
-** [BCCC-DarkNet-2025](https://www.yorku.ca/research/bccc/ucs-technical/cybersecurity-datasets-cds/encrypted-traffic-dataset-bccc-darknet-2025/)
+**Dataset Link:** [BCCC-DarkNet-2025](https://www.yorku.ca/research/bccc/ucs-technical/cybersecurity-datasets-cds/encrypted-traffic-dataset-bccc-darknet-2025/)
 
 ## 🛠️ Installation
 
